@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <pattern id="dotsWall" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="2.6" fill="#de8a2e" opacity=".28"/>
+      <circle cx="12" cy="12" r="2.6" fill="#de8a2e" opacity=".28"/>
+    </pattern>
+    <pattern id="dotsShade" width="9" height="9" patternUnits="userSpaceOnUse">
+      <circle cx="2.5" cy="2.5" r="1.7" fill="#000" opacity=".22"/>
+      <circle cx="7" cy="7" r="1.7" fill="#000" opacity=".22"/>
+    </pattern>
+    <pattern id="dotsNight" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.4" fill="#2e3a8c"/>
+      <circle cx="8" cy="8" r="1.4" fill="#2e3a8c"/>
+    </pattern>
+    <radialGradient id="vignette" cx="50%" cy="45%" r="70%">
+      <stop offset="60%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000" stop-opacity=".22"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff6c8" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#fff6c8" stop-opacity=".15"/>
+    </linearGradient>
+    <clipPath id="slideClip"><rect x="478" y="98" width="624" height="364"/></clipPath>
+    <clipPath id="nightClip"><rect x="846" y="168" width="236" height="270" rx="10"/></clipPath>
+  </defs>
+
+  <!-- wall -->
+  <rect width="1200" height="800" fill="#f6e6c4"/>
+  <rect width="1200" height="610" fill="url(#dotsWall)"/>
+  <!-- wainscot -->
+  <rect x="0" y="540" width="1200" height="70" fill="#e9cf9c" stroke="#16161f" stroke-width="5"/>
+  <rect x="0" y="540" width="1200" height="70" fill="url(#dotsShade)" opacity=".6"/>
+
+  <!-- ceiling lamps -->
+  <g stroke="#16161f" stroke-width="5" stroke-linejoin="round">
+    <line x1="300" y1="0" x2="300" y2="22"/>
+    <path d="M262 22 h76 l14 24 h-104 z" fill="#1b2566"/>
+    <line x1="1000" y1="0" x2="1000" y2="10"/>
+    <path d="M968 10 h64 l12 20 h-88 z" fill="#1b2566"/>
+  </g>
+  <!-- spotlight on the speaker -->
+  <path d="M250 46 L352 46 L470 612 L120 612 Z" fill="url(#beam)"/>
+
+  <!-- projection screen -->
+  <g stroke="#16161f" stroke-width="6" stroke-linejoin="round">
+    <rect x="456" y="72" width="670" height="22" rx="8" fill="#4a4a55"/>
+    <rect x="470" y="90" width="640" height="380" fill="#ffffff"/>
+  </g>
+  <g clip-path="url(#slideClip)">
+    <!-- slide title bar -->
+    <rect x="470" y="90" width="640" height="54" fill="#1b2566"/>
+    <text x="790" y="127" text-anchor="middle" font-family="Inter Display, Inter, sans-serif" font-weight="900" font-style="italic" font-size="28" fill="#ffffff">What's inside a neutron star?</text>
+    <!-- M-R plot -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M545 430 V170" stroke="#16161f" stroke-width="5"/>
+      <path d="M540 425 H808" stroke="#16161f" stroke-width="5"/>
+      <path d="M545 165 l-8 14 h16 z" fill="#16161f" stroke="#16161f" stroke-width="2"/>
+      <path d="M813 425 l-14 -8 v16 z" fill="#16161f" stroke="#16161f" stroke-width="2"/>
+      <line x1="548" y1="222" x2="800" y2="222" stroke="#9a9a9a" stroke-width="3" stroke-dasharray="10 8"/>
+      <path d="M778 399 C760 350 745 300 718 262 C700 236 690 215 670 201 C655 194 645 200 640 206" stroke="#c4532a" stroke-width="7"/>
+      <path d="M735 399 C722 350 708 312 690 286 C674 262 658 247 638 240 C618 234 600 240 586 252" stroke="#3f78ad" stroke-width="7"/>
+    </g>
+    <text x="528" y="190" font-family="Inter, sans-serif" font-style="italic" font-weight="700" font-size="24" fill="#16161f" text-anchor="end">M</text>
+    <text x="800" y="455" font-family="Inter, sans-serif" font-style="italic" font-weight="700" font-size="24" fill="#16161f">R</text>
+    <!-- merger panel -->
+    <rect x="846" y="168" width="236" height="270" rx="10" fill="#0b1130"/>
+    <g clip-path="url(#nightClip)">
+      <rect x="846" y="168" width="236" height="270" fill="url(#dotsNight)"/>
+      <g fill="none" stroke="#9ccbd8" stroke-width="4" opacity=".75">
+        <circle cx="964" cy="303" r="70"/>
+        <circle cx="964" cy="303" r="100" opacity=".7"/>
+        <circle cx="964" cy="303" r="132" opacity=".45"/>
+      </g>
+      <path d="M915 300 C925 250 1005 250 1013 300 C1003 350 925 352 915 300" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="6 7" opacity=".7"/>
+      <circle cx="935" cy="292" r="24" fill="#9ccbd8" stroke="#ffffff" stroke-width="4"/>
+      <circle cx="928" cy="285" r="7" fill="#ffffff"/>
+      <circle cx="994" cy="314" r="24" fill="#9ccbd8" stroke="#ffffff" stroke-width="4"/>
+      <circle cx="987" cy="307" r="7" fill="#ffffff"/>
+      <g fill="#fff6c8"><circle cx="870" cy="190" r="2.5"/><circle cx="1060" cy="200" r="2"/><circle cx="1050" cy="415" r="2.5"/><circle cx="880" cy="410" r="2"/><circle cx="1068" cy="300" r="1.8"/></g>
+    </g>
+  </g>
+  <!-- laser dot -->
+  <circle cx="670" cy="201" r="13" fill="#ff3b30" opacity=".35"/>
+  <circle cx="670" cy="201" r="6" fill="#ff3b30" stroke="#fff" stroke-width="2"/>
+
+  <!-- stage edge -->
+  <rect x="-10" y="608" width="1220" height="30" fill="#8a5636" stroke="#16161f" stroke-width="5"/>
+  <rect x="-10" y="636" width="1220" height="180" fill="#1b2566"/>
+  <rect x="-10" y="636" width="1220" height="180" fill="url(#dotsShade)"/>
+
+  <!-- podium -->
+  <g stroke="#16161f" stroke-width="5" stroke-linejoin="round">
+    <path d="M86 440 L236 440 L226 610 L96 610 Z" fill="#a8693f"/>
+    <path d="M86 440 L236 440 L226 610 L96 610 Z" fill="url(#dotsShade)"/>
+    <path d="M72 420 L250 420 L240 444 L82 444 Z" fill="#c4834f"/>
+    <!-- laptop (back of lid) -->
+    <path d="M110 420 L124 352 L206 352 L198 420 Z" fill="#b9bcc8"/>
+  </g>
+  <text x="161" y="545" text-anchor="middle" font-family="Inter Display, Inter, sans-serif" font-weight="900" font-style="italic" font-size="38" fill="#ffffff" stroke="#16161f" stroke-width="2">NP3M</text>
+  <circle cx="160" cy="386" r="13" fill="#de8a2e" stroke="#16161f" stroke-width="3"/>
+
+  <!-- speaker -->
+  <g stroke="#16161f" stroke-linejoin="round" stroke-linecap="round">
+    <!-- legs -->
+    <path d="M282 470 L276 596 L306 596 L314 480 Z" fill="#2b2d42" stroke-width="5"/>
+    <path d="M322 480 L334 596 L364 596 L352 470 Z" fill="#2b2d42" stroke-width="5"/>
+    <ellipse cx="288" cy="600" rx="24" ry="10" fill="#16161f" stroke-width="3"/>
+    <ellipse cx="352" cy="600" rx="24" ry="10" fill="#16161f" stroke-width="3"/>
+    <!-- left arm (holding clicker) -->
+    <path d="M270 352 C248 380 240 405 250 430 L274 446" fill="none" stroke-width="36"/>
+    <path d="M270 352 C248 380 240 405 250 430 L274 446" fill="none" stroke="#1b2566" stroke-width="26"/>
+    <!-- torso / blazer -->
+    <path d="M262 340 C280 322 350 322 368 340 L362 482 L268 482 Z" fill="#1b2566" stroke-width="5"/>
+    <path d="M262 340 C280 322 350 322 368 340 L362 482 L268 482 Z" fill="url(#dotsShade)" stroke="none" opacity=".7"/>
+    <!-- shirt -->
+    <path d="M296 330 L334 330 L322 420 L308 420 Z" fill="#9ccbd8" stroke-width="4"/>
+    <path d="M304 330 L315 352 L326 330" fill="none" stroke-width="4"/>
+    <!-- lanyard + badge -->
+    <path d="M300 334 L312 410 M330 334 L318 410" fill="none" stroke="#c4532a" stroke-width="5"/>
+    <rect x="300" y="406" width="30" height="36" rx="4" fill="#ffffff" stroke-width="4"/>
+    <rect x="306" y="414" width="18" height="6" fill="#de8a2e" stroke="none"/>
+    <!-- right arm raised with laser pointer -->
+    <path d="M360 350 C390 352 410 340 420 318 L450 282" fill="none" stroke-width="36"/>
+    <path d="M360 350 C390 352 410 340 420 318 L450 282" fill="none" stroke="#1b2566" stroke-width="26"/>
+    <!-- hands -->
+    <circle cx="278" cy="448" r="14" fill="#c98d5f" stroke-width="4"/>
+    <rect x="270" y="440" width="10" height="20" rx="3" fill="#16161f" stroke-width="2"/>
+    <circle cx="455" cy="276" r="14" fill="#c98d5f" stroke-width="4"/>
+    <path d="M458 270 L480 252" stroke-width="9"/>
+    <!-- neck + head -->
+    <rect x="302" y="296" width="26" height="36" fill="#c98d5f" stroke-width="4"/>
+    <ellipse cx="270" cy="262" rx="9" ry="13" fill="#c98d5f" stroke-width="4"/>
+    <ellipse cx="360" cy="262" rx="9" ry="13" fill="#c98d5f" stroke-width="4"/>
+    <circle cx="315" cy="258" r="46" fill="#c98d5f" stroke-width="5"/>
+    <!-- hair -->
+    <path d="M268 262 C262 205 300 190 330 196 C362 200 374 228 364 256 C352 236 330 226 300 230 C288 234 278 246 274 264 Z" fill="#3a2418" stroke-width="5"/>
+    <!-- glasses -->
+    <circle cx="298" cy="262" r="12" fill="#ffffff" fill-opacity=".35" stroke-width="4"/>
+    <circle cx="334" cy="262" r="12" fill="#ffffff" fill-opacity=".35" stroke-width="4"/>
+    <path d="M310 262 h12" stroke-width="4" fill="none"/>
+    <circle cx="300" cy="263" r="3.5" fill="#16161f" stroke="none"/>
+    <circle cx="336" cy="263" r="3.5" fill="#16161f" stroke="none"/>
+    <path d="M287 243 q10 -7 20 -2 M325 241 q10 -5 20 2" fill="none" stroke-width="4"/>
+    <!-- open, talking mouth -->
+    <path d="M302 282 Q318 280 333 282 Q330 302 317 302 Q304 302 302 282 Z" fill="#7a1f1f" stroke-width="4"/>
+    <path d="M308 294 Q317 289 326 294 Q322 300 317 300 Q311 300 308 294 Z" fill="#e0625a" stroke="none"/>
+  </g>
+  <!-- laser beam -->
+  <path d="M480 252 L664 204" stroke="#ff3b30" stroke-width="3" stroke-dasharray="2 6" stroke-linecap="round" opacity=".9"/>
+
+  <!-- speech bubble -->
+  <g stroke="#16161f" stroke-width="5" stroke-linejoin="round">
+    <path d="M60 90 h300 a22 22 0 0 1 22 22 v58 a22 22 0 0 1 -22 22 h-62 l-18 34 l-4 -34 h-216 a22 22 0 0 1 -22 -22 v-58 a22 22 0 0 1 22 -22 z" fill="#ffffff"/>
+  </g>
+  <text x="210" y="155" text-anchor="middle" font-family="Inter Display, Inter, sans-serif" font-weight="900" font-style="italic" font-size="36" fill="#16161f">Any questions?</text>
+
+  <!-- audience: back row -->
+  <g stroke="#16161f" stroke-width="5" stroke-linejoin="round">
+    <!-- 1 -->
+    <path d="M70 760 C70 708 180 708 180 760 V800 H70 Z" fill="#c4532a"/>
+    <circle cx="125" cy="676" r="32" fill="#2a1a12"/>
+    <!-- 2 (bald) -->
+    <path d="M250 760 C250 708 360 708 360 760 V800 H250 Z" fill="#3f78ad"/>
+    <circle cx="305" cy="676" r="32" fill="#e3b28a"/>
+    <path d="M276 690 C285 708 325 708 334 690" fill="none" stroke="#a87750" stroke-width="4"/>
+    <!-- 3 ponytail -->
+    <path d="M430 760 C430 708 540 708 540 760 V800 H430 Z" fill="#de8a2e"/>
+    <circle cx="485" cy="676" r="32" fill="#8b4a22"/>
+    <path d="M485 700 C478 722 492 736 500 742" fill="none" stroke="#8b4a22" stroke-width="14"/>
+    <!-- 4 -->
+    <path d="M610 760 C610 708 720 708 720 760 V800 H610 Z" fill="#2e3a8c"/>
+    <circle cx="665" cy="676" r="32" fill="#d9c27a"/>
+    <!-- 5 asleep, tilted -->
+    <path d="M790 760 C790 708 900 708 900 760 V800 H790 Z" fill="#9ccbd8"/>
+    <ellipse cx="826" cy="694" rx="8" ry="11" fill="#c98d5f"/><circle cx="862" cy="688" r="32" fill="#16161f"/>
+    <!-- 6 curly -->
+    <path d="M970 760 C970 708 1080 708 1080 760 V800 H970 Z" fill="#c4532a"/>
+    <g fill="#3a2418"><circle cx="1025" cy="676" r="30"/><circle cx="1002" cy="664" r="14"/><circle cx="1048" cy="664" r="14"/><circle cx="1025" cy="650" r="14"/><circle cx="1000" cy="688" r="12"/><circle cx="1050" cy="688" r="12"/></g>
+    <!-- 7 (right edge) -->
+    <path d="M1130 760 C1130 708 1240 708 1240 760 V800 H1130 Z" fill="#de8a2e"/>
+    <circle cx="1185" cy="676" r="32" fill="#5a3a2a"/>
+  </g>
+  <!-- Zzz -->
+  <g font-family="Inter Display, Inter, sans-serif" font-weight="900" font-style="italic" fill="#ffffff" stroke="#16161f" stroke-width="2">
+    <text x="880" y="640" font-size="26">z</text>
+    <text x="902" y="616" font-size="32">z</text>
+    <text x="928" y="588" font-size="40">Z</text>
+  </g>
+
+  <!-- audience: person 4 raises a hand -->
+  <g stroke="#16161f" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M708 738 C722 690 734 650 746 606" fill="none" stroke-width="30"/>
+    <path d="M708 738 C722 690 734 650 746 606" fill="none" stroke="#2e3a8c" stroke-width="20"/>
+    <g fill="#c98d5f" stroke-width="4">
+      <rect x="733" y="548" width="10" height="34" rx="5"/>
+      <rect x="744" y="542" width="10" height="38" rx="5"/>
+      <rect x="755" y="546" width="10" height="36" rx="5"/>
+      <rect x="766" y="554" width="9" height="30" rx="4.5"/>
+      <rect x="719" y="570" width="10" height="26" rx="5" transform="rotate(-35 724 583)"/>
+      <path d="M731 572 H776 V590 C776 606 766 614 752 614 C738 614 731 604 731 590 Z"/>
+    </g>
+  </g>
+
+  <!-- vignette -->
+  <rect width="1200" height="800" fill="url(#vignette)"/>
+</svg>
