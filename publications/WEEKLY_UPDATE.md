@@ -10,7 +10,14 @@ The update has two parts, with different rules:
   papers and stops. After the PI replies with the papers to post, it prepares those News items in
   a **pull request**, and the PI publishes them by merging it.
 
-Commit with `git -c user.name=cratti -c user.email=47761490+cratti@users.noreply.github.com commit ...`.
+Commit with the session's default git identity, so automated commits are clearly marked as such.
+
+## 0. Start from the current site
+
+The same session is reused every week. Before anything else run
+`git checkout main && git pull --ff-only origin main` and make sure `git status` is clean. If the
+working tree has leftovers from an earlier week, report them rather than discarding work that is
+not yet on GitHub. Keep downloads and scratch files outside the repository.
 
 ## Safety rules
 
@@ -40,7 +47,8 @@ Commit with `git -c user.name=cratti -c user.email=47761490+cratti@users.noreply
 ## B. News shortlist (then stop and wait)
 
 For each new paper, read its arXiv abs page (title, authors, abstract, comments, and the v1
-"Submitted on" date). Then end the turn with a message in this form:
+"Submitted on" date). Send a push notification (PushNotification tool) saying that the
+shortlist is ready, then end the turn with a message in this form:
 
 > **NP3M weekly update.** The Publications page now lists N new papers (total T): [link]
 >
@@ -94,4 +102,4 @@ For each chosen paper:
    `index.html`, `news_images/NAME*`), push it, and open a pull request into `main` with
    `gh pr create`. In the description, list each item with its title, summary and arXiv link,
    and say that merging the pull request publishes the items on np3m.org.
-6. Reply with the pull-request link. Do not merge it yourself.
+6. Reply with the pull-request link and switch back to `main`. Do not merge the pull request yourself.
