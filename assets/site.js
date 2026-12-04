@@ -32,36 +32,43 @@
     if (e.key === 'Escape') document.querySelectorAll('.has-menu.open').forEach(function (x) { x.classList.remove('open'); });
   });
 
-  // ---- home page: keep "upcoming seminars" current without rebuilding
+  // ---- home page: keep "upcoming seminars" current without rebuilding.
+  // If no talks are scheduled, the message in #sem-note (edit it in index.html) is shown instead.
   var data = document.getElementById('seminar-data');
   var list = document.getElementById('sem-list');
+  var note = document.getElementById('sem-note');
   if (data && list) {
     try {
       var all = JSON.parse(data.textContent);
       var today = new Date(); today.setHours(0, 0, 0, 0);
       var parse = function (s) { var p = s.split('-'); return new Date(+p[0], +p[1] - 1, +p[2]); };
       var up = all.filter(function (x) { return parse(x.d) >= today; });
-      var show = up.length ? up.slice(0, 3) : all.slice(-3).reverse();
-      document.getElementById('sem-heading').textContent = up.length ? 'Upcoming Seminars' : 'Recent Seminars';
-      var mon = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-      list.innerHTML = '';
-      show.forEach(function (x) {
-        var d = parse(x.d);
-        var li = document.createElement('li'); li.className = 'event';
-        var tile = document.createElement('div'); tile.className = 'datetile';
-        var m = document.createElement('span'); m.textContent = mon[d.getMonth()];
-        var b = document.createElement('b'); b.textContent = d.getDate();
-        tile.append(m, b);
-        var body = document.createElement('div');
-        var t = document.createElement(x.v ? 'a' : 'p'); t.className = 'event-title';
-        t.textContent = 'NP3M Seminar with ' + x.s;
-        if (x.v) { t.href = x.v; t.style.display = 'block'; t.style.textDecoration = 'none'; }
-        var meta = document.createElement('p'); meta.className = 'event-meta'; meta.textContent = x.i;
-        body.append(t, meta);
-        li.append(tile, body);
-        list.appendChild(li);
-      });
-    } catch (err) { /* keep server-rendered list */ }
+      if (up.length) {
+        if (note) note.style.display = 'none';
+        list.style.display = '';
+        var mon = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+        list.innerHTML = '';
+        up.slice(0, 3).forEach(function (x) {
+          var d = parse(x.d);
+          var li = document.createElement('li'); li.className = 'event';
+          var tile = document.createElement('div'); tile.className = 'datetile';
+          var m = document.createElement('span'); m.textContent = mon[d.getMonth()];
+          var b = document.createElement('b'); b.textContent = d.getDate();
+          tile.append(m, b);
+          var body = document.createElement('div');
+          var t = document.createElement(x.v ? 'a' : 'p'); t.className = 'event-title';
+          t.textContent = 'NP3M Seminar with ' + x.s;
+          if (x.v) { t.href = x.v; t.style.display = 'block'; t.style.textDecoration = 'none'; }
+          var meta = document.createElement('p'); meta.className = 'event-meta'; meta.textContent = x.i;
+          body.append(t, meta);
+          li.append(tile, body);
+          list.appendChild(li);
+        });
+      } else {
+        if (note) note.style.display = '';
+        list.style.display = 'none';
+      }
+    } catch (err) { /* keep server-rendered content */ }
   }
 
   // ---- hero: inspiralling neutron stars emitting gravitational waves
