@@ -199,6 +199,7 @@ a.chip.solid:hover { background: var(--primary-hover); }
 .prose p.authors { margin-left: 0; margin-top: -.6em; padding-left: 14px; border-left: 2px solid var(--sky); }
 .prose-grid { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 56px; align-items: start; }
 .figure { margin: 0; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; position: sticky; top: 140px; }
+.figure figcaption { font-size: 13px; line-height: 1.45; color: var(--muted); margin-top: 10px; }
 .pillars { display: grid; gap: 14px; }
 .pillar { background: var(--sand); border-radius: var(--radius); padding: 22px 22px 18px; }
 .pillar h3 { font-size: 18px; font-weight: 600; margin-top: 8px; }
