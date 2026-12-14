@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GR-Athena++: Binary Neutron Star Merger Simulations with Neutrino Transport | NP3M</title>
+<meta name="description" content="Nuclear Physics from Multi-Messenger Mergers (NP3M), an NSF Focused Research Hub.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="utility"><div class="wrap">
+    <span>An NSF Focused Research Hub</span>
+    <span class="util-links"><a href="https://nsf.gov/awardsearch/showAward?AWD_ID=2623480">NSF Award 26-23480</a><a href="contact.html">Contact</a></span>
+  </div></div>
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="NP3M home">
+      <img src="frh-logo.png" alt="NP3M" width="168" height="47">
+      <span class="brand-text">Nuclear Physics from<br>Multi-Messenger Mergers</span>
+    </a>
+    <button class="burger" aria-expanded="false" aria-controls="primary-nav" aria-label="Menu"><span></span><span></span><span></span></button>
+    <nav id="primary-nav" aria-label="Primary"><ul><li class="has-menu"><button class="top" aria-expanded="false">About<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button><ul class="menu"><li><a href="executive_board.html">Executive Board</a></li><li><a href="policy.html">Code of Conduct &amp; Policy</a></li><li><a href="contact.html">Contact</a></li></ul></li><li class="has-menu"><button class="top" aria-expanded="false">Science<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button><ul class="menu"><li><a href="science.html">Overview</a></li><li><a href="publications.html">Publications</a></li></ul></li><li class="has-menu"><button class="top" aria-expanded="false">People<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button><ul class="menu"><li><a href="fellows.html">NP3M Fellows</a></li><li><a href="people.html">Participating Scientists</a></li></ul></li><li><a class="top" href="news.html">News</a></li><li><a class="top" href="seminars.html">Seminars</a></li><li class="has-menu"><button class="top" aria-expanded="false">Events<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button><ul class="menu"><li><a href="school_2025.html">2025 Summer School</a></li><li><a href="site_collab.html">NSF Site Visit &amp; Collaboration Meeting</a></li><li><a href="kickoff.html">Kickoff Meeting</a></li></ul></li></ul></nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="page-head"><div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><a href="news.html">News</a><span>/</span>Article</nav>
+  <p class="kicker">February 20, 2026</p>
+  <h1 class="h1-article">GR-Athena++: Binary Neutron Star Merger Simulations with Neutrino Transport</h1>
+  <p class="page-lead authors">Boris Daszuta, Sebastiano Bernuzzi, Maximilian Jacobi, Eduardo M. Gutiérrez, Peter Hammond, William Cook, and David Radice</p>
+  <div class="chips"><a class="chip solid" href="https://doi.org/10.1103/9zlj-fngj">Phys. Rev. D 114 (2026) 044062 <svg class="ico ext" viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4H4v12h12v-4M11 4h5v5m0-5-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="chip" href="https://arxiv.org/abs/2602.18290">arXiv:2602.18290 <svg class="ico ext" viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4H4v12h12v-4M11 4h5v5m0-5-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+</div></section>
+<section class="band"><div class="wrap prose-grid">
+  <article class="prose"><p>Neutrinos play a central role in binary neutron star mergers: they cool the merger remnant and change the composition of the ejected material, which determines the nucleosynthesis and the kilonova. Simulations that combine general-relativistic magnetohydrodynamics with neutrino transport are demanding, especially when the remnant collapses to a black hole, and such simulations remain relatively unexplored.</p><p>Boris Daszuta, Sebastiano Bernuzzi, Maximilian Jacobi, Eduardo M. Guti&eacute;rrez, Peter Hammond, William Cook and David Radice present general-relativistic radiation magnetohydrodynamics simulations of binary neutron star mergers performed with GR-Athena++. Neutrino transport is treated with a moment-based, energy-integrated scheme (M1), augmented by the evolution of the neutrino number density (N0). The implementation is validated with an extensive suite of standard tests and performs robustly with adaptive mesh refinement. To handle gravitational collapse, the authors introduce a new excision technique that tapers the evolution of the state vector inside the apparent horizon, and demonstrate it first on the collapse of a uniformly rotating, magnetized neutron star.</p><p>The authors then simulate two demanding merger scenarios: a long-lived remnant with the DD2 equation of state, evolved with full general-relativistic magnetohydrodynamics and M1 neutrino transport, and a binary with the SFHo equation of state that collapses to a black hole. The SFHo system is evolved stably for about 75&nbsp;ms after horizon formation with magnetic fields and about 100&nbsp;ms without, with no spurious mass injection, demonstrating robust handling of the excision and of the post-collapse accretion phase. At the resolutions and timescales considered, magnetic fields do not drastically alter the large-scale merger dynamics, the neutrino luminosities or the gravitational waveforms. Planned improvements include more complete neutrino interaction rates and a multigroup (spectral) M1 scheme, which will enable more reliable predictions of the ejecta composition and kilonova light curves.</p></article>
+  <figure class="figure"><img src="news_images/daszuta26.png" alt="Five equatorial snapshots of the electron fraction in a binary neutron star merger from merger to 20 milliseconds later, comparing two numerical solvers in the upper and lower halves."><figcaption>Electron fraction <i>Y</i><sub>e</sub> in the equatorial plane of the magnetized DD2 binary, simulated with M1+N0 neutrino transport, from the merger to 20&nbsp;ms later. The upper and lower halves compare two numerical solvers (LLF and HLLE); black and green contours mark densities of 10<sup>11</sup>&ndash;10<sup>13</sup>&nbsp;g&nbsp;cm<sup>&minus;3</sup> with and without magnetic fields, and gray lines show the mesh-refinement blocks. Figure from <a href="https://arxiv.org/abs/2602.18290">arXiv:2602.18290</a>.</figcaption></figure>
+</div></section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <img src="frh-logo.png" alt="NP3M" width="180" height="50">
+      <p>Nuclear Physics from Multi-Messenger Mergers &mdash; an NSF Focused Research Hub.</p>
+      <a class="footer-cta" href="https://multimessenge-kof2110.slack.com">Join our Slack channel <svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+    <div><h2>About</h2><ul><li><a href="index.html">Home</a></li><li><a href="science.html">Science</a></li><li><a href="policy.html">Code of Conduct &amp; Policy</a></li><li><a href="contact.html">Contact</a></li></ul></div><div><h2>People</h2><ul><li><a href="fellows.html">NP3M Fellows</a></li><li><a href="people.html">Participating Scientists</a></li><li><a href="executive_board.html">Executive Board</a></li><li><a href="people.html#advisory-committee">Advisory Committee</a></li></ul></div><div><h2>Research</h2><ul><li><a href="news.html">NP3M News</a></li><li><a href="seminars.html">Seminar Series</a></li><li><a href="https://dcc.np3m.org">Document Control Center</a></li></ul></div><div><h2>Events</h2><ul><li><a href="school_2025.html">2025 Summer School</a></li><li><a href="site_collab.html">NSF Site Visit &amp; Collaboration Meeting</a></li><li><a href="kickoff.html">Kickoff Meeting</a></li></ul></div>
+  </div>
+  <div class="footer-bottom">
+    <div class="wrap">
+      <p>NP3M is supported by the National Science Foundation under Grant Number
+      <a href="https://nsf.gov/awardsearch/showAward?AWD_ID=2623480">26-23480</a>.
+      Any opinions, findings, and conclusions or recommendations expressed in this material are those of the
+      author(s) and do not necessarily reflect the views of the National Science Foundation.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

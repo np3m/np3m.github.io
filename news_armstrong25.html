@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emulators for Scarce and Noisy Data: Application to Auxiliary-Field Diffusion Monte Carlo for Neutron Matter | NP3M</title>
+<meta name="description" content="Nuclear Physics from Multi-Messenger Mergers (NP3M), an NSF Focused Research Hub.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="utility"><div class="wrap">
+    <span>An NSF Focused Research Hub</span>
+    <span class="util-links"><a href="https://nsf.gov/awardsearch/showAward?AWD_ID=2623480">NSF Award 26-23480</a><a href="contact.html">Contact</a></span>
+  </div></div>
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="NP3M home">
+      <img src="frh-logo.png" alt="NP3M" width="168" height="47">
+      <span class="brand-text">Nuclear Physics from<br>Multi-Messenger Mergers</span>
+    </a>
+    <button class="burger" aria-expanded="false" aria-controls="primary-nav" aria-label="Menu"><span></span><span></span><span></span></button>
+    <nav id="primary-nav" aria-label="Primary"><ul><li class="has-menu"><button class="top" aria-expanded="false">About<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button><ul class="menu"><li><a href="executive_board.html">Executive Board</a></li><li><a href="policy.html">Code of Conduct &amp; Policy</a></li><li><a href="contact.html">Contact</a></li></ul></li><li class="has-menu"><button class="top" aria-expanded="false">Science<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button><ul class="menu"><li><a href="science.html">Overview</a></li><li><a href="publications.html">Publications</a></li></ul></li><li class="has-menu"><button class="top" aria-expanded="false">People<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button><ul class="menu"><li><a href="fellows.html">NP3M Fellows</a></li><li><a href="people.html">Participating Scientists</a></li></ul></li><li><a class="top" href="news.html">News</a></li><li><a class="top" href="seminars.html">Seminars</a></li><li class="has-menu"><button class="top" aria-expanded="false">Events<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button><ul class="menu"><li><a href="school_2025.html">2025 Summer School</a></li><li><a href="site_collab.html">NSF Site Visit &amp; Collaboration Meeting</a></li><li><a href="kickoff.html">Kickoff Meeting</a></li></ul></li></ul></nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="page-head"><div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><a href="news.html">News</a><span>/</span>Article</nav>
+  <p class="kicker">February 5, 2025</p>
+  <h1 class="h1-article">Emulators for Scarce and Noisy Data: Application to Auxiliary-Field Diffusion Monte Carlo for Neutron Matter</h1>
+  <p class="page-lead authors">Cassandra L. Armstrong, Pablo Giuliani, Kyle Godbey, Rahul Somasundaram, and Ingo Tews</p>
+  <div class="chips"><a class="chip solid" href="https://doi.org/10.1103/9928-wyjm">Phys. Rev. Lett. 135 (2025) 142501 <svg class="ico ext" viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4H4v12h12v-4M11 4h5v5m0-5-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="chip" href="https://arxiv.org/abs/2502.03680">arXiv:2502.03680 <svg class="ico ext" viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4H4v12h12v-4M11 4h5v5m0-5-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+</div></section>
+<section class="band"><div class="wrap prose-grid">
+  <article class="prose"><p>Interpreting multimessenger observations of neutron stars requires the equation of state of pure neutron matter with well-quantified uncertainties, ideally propagated directly from the nuclear interactions. That would require solving the nuclear many-body problem for a prohibitively large number of nuclear Hamiltonians. Quantum Monte Carlo methods such as auxiliary-field diffusion Monte Carlo (AFDMC) give precise and accurate results for neutron matter, but they are too computationally expensive for the many fast evaluations that uncertainty propagation needs.</p><p>Cassandra L. Armstrong, Pablo Giuliani, Kyle Godbey, Rahul Somasundaram and Ingo Tews use parametric matrix models to build fast emulators, or surrogate models, of AFDMC calculations of neutron matter, trained on only a small number of high-fidelity calculations. With these emulators they propagate the uncertainties of the coupling constants of chiral effective field theory interactions, which include an estimate of the theory&rsquo;s truncation uncertainty, directly to the equation of state.</p><p>The emulators faithfully reproduce the high-fidelity calculations, although care is needed because level crossings can appear in the fits. The resulting distributions of the energy per particle are skewed at each density, with the skewness growing with density, and the final uncertainty band differs from earlier estimates based on Gaussian processes. Producing the training data cost 22.4 million CPU-hours, while the final results for 250,000 sets of coupling constants take about 6.5 seconds on commodity hardware. The approach provides robust uncertainty estimates for astrophysical data analyses, and the authors plan to use such emulators to constrain the coupling constants of nuclear interactions directly from astrophysical observations.</p></article>
+  <figure class="figure"><img src="news_images/armstrong25.png" alt="Energy per particle of pure neutron matter versus density, with blue uncertainty bands from the emulators and red lines from a Gaussian-process estimate"><figcaption>Energy per particle of pure neutron matter as a function of density, with the 50%, 68% and 90% uncertainty bands obtained by propagating the coupling-constant uncertainties through the emulators (blue). The red lines show the mean and 68% band of an earlier Gaussian-process error estimate. Figure from <a href="https://arxiv.org/abs/2502.03680">arXiv:2502.03680</a>.</figcaption></figure>
+</div></section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <img src="frh-logo.png" alt="NP3M" width="180" height="50">
+      <p>Nuclear Physics from Multi-Messenger Mergers &mdash; an NSF Focused Research Hub.</p>
+      <a class="footer-cta" href="https://multimessenge-kof2110.slack.com">Join our Slack channel <svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+    <div><h2>About</h2><ul><li><a href="index.html">Home</a></li><li><a href="science.html">Science</a></li><li><a href="policy.html">Code of Conduct &amp; Policy</a></li><li><a href="contact.html">Contact</a></li></ul></div><div><h2>People</h2><ul><li><a href="fellows.html">NP3M Fellows</a></li><li><a href="people.html">Participating Scientists</a></li><li><a href="executive_board.html">Executive Board</a></li><li><a href="people.html#advisory-committee">Advisory Committee</a></li></ul></div><div><h2>Research</h2><ul><li><a href="news.html">NP3M News</a></li><li><a href="seminars.html">Seminar Series</a></li><li><a href="https://dcc.np3m.org">Document Control Center</a></li></ul></div><div><h2>Events</h2><ul><li><a href="school_2025.html">2025 Summer School</a></li><li><a href="site_collab.html">NSF Site Visit &amp; Collaboration Meeting</a></li><li><a href="kickoff.html">Kickoff Meeting</a></li></ul></div>
+  </div>
+  <div class="footer-bottom">
+    <div class="wrap">
+      <p>NP3M is supported by the National Science Foundation under Grant Number
+      <a href="https://nsf.gov/awardsearch/showAward?AWD_ID=2623480">26-23480</a>.
+      Any opinions, findings, and conclusions or recommendations expressed in this material are those of the
+      author(s) and do not necessarily reflect the views of the National Science Foundation.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

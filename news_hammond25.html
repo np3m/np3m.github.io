@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Not-Quite-Transcendental Functions For Logarithmic Interpolation of Tabulated Data | NP3M</title>
+<meta name="description" content="Nuclear Physics from Multi-Messenger Mergers (NP3M), an NSF Focused Research Hub.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="utility"><div class="wrap">
+    <span>An NSF Focused Research Hub</span>
+    <span class="util-links"><a href="https://nsf.gov/awardsearch/showAward?AWD_ID=2623480">NSF Award 26-23480</a><a href="contact.html">Contact</a></span>
+  </div></div>
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="NP3M home">
+      <img src="frh-logo.png" alt="NP3M" width="168" height="47">
+      <span class="brand-text">Nuclear Physics from<br>Multi-Messenger Mergers</span>
+    </a>
+    <button class="burger" aria-expanded="false" aria-controls="primary-nav" aria-label="Menu"><span></span><span></span><span></span></button>
+    <nav id="primary-nav" aria-label="Primary"><ul><li class="has-menu"><button class="top" aria-expanded="false">About<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button><ul class="menu"><li><a href="executive_board.html">Executive Board</a></li><li><a href="policy.html">Code of Conduct &amp; Policy</a></li><li><a href="contact.html">Contact</a></li></ul></li><li class="has-menu"><button class="top" aria-expanded="false">Science<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button><ul class="menu"><li><a href="science.html">Overview</a></li><li><a href="publications.html">Publications</a></li></ul></li><li class="has-menu"><button class="top" aria-expanded="false">People<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button><ul class="menu"><li><a href="fellows.html">NP3M Fellows</a></li><li><a href="people.html">Participating Scientists</a></li></ul></li><li><a class="top" href="news.html">News</a></li><li><a class="top" href="seminars.html">Seminars</a></li><li class="has-menu"><button class="top" aria-expanded="false">Events<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button><ul class="menu"><li><a href="school_2025.html">2025 Summer School</a></li><li><a href="site_collab.html">NSF Site Visit &amp; Collaboration Meeting</a></li><li><a href="kickoff.html">Kickoff Meeting</a></li></ul></li></ul></nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="page-head"><div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><a href="news.html">News</a><span>/</span>Article</nav>
+  <p class="kicker">January 9, 2025</p>
+  <h1 class="h1-article">Not-Quite-Transcendental Functions For Logarithmic Interpolation of Tabulated Data</h1>
+  <p class="page-lead authors">Peter C. Hammond, Jacob M. Fields, Jonah M. Miller, and Brandon L. Barker</p>
+  <div class="chips"><a class="chip solid" href="https://doi.org/10.3847/1538-4365/adbbd4">Astrophys. J. Suppl. 277 (2025) 65 <svg class="ico ext" viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4H4v12h12v-4M11 4h5v5m0-5-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="chip" href="https://arxiv.org/abs/2501.05410">arXiv:2501.05410 <svg class="ico ext" viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4H4v12h12v-4M11 4h5v5m0-5-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+</div></section>
+<section class="band"><div class="wrap prose-grid">
+  <article class="prose"><p>Tabulated data are everywhere in computational astrophysics, from nuclear and terrestrial equations of state to photon and neutrino opacities and nuclear reaction rates. These tables typically span many orders of magnitude, so they are usually interpolated in logarithmic variables. Logarithms, however, are transcendental functions that are expensive to evaluate, and table lookups can become a bottleneck in simulations such as those of neutron-star mergers and core-collapse supernovae.</p><p>Peter Hammond, Jacob Fields, Jonah Miller and Brandon Barker build on earlier &ldquo;not-quite-transcendental&rdquo; (NQT) functions, which exploit the structure of floating-point numbers to provide fast, exactly invertible, almost logarithmic transformations. They show that these original, first-order functions introduce additional interpolation errors, and introduce a new family of second-order NQT functions that cures this problem at a modest extra cost. They test the method on lookups in the SFHo nuclear equation of state and in a terrestrial equation of state for copper, and in simulations of an isolated neutron star with the numerical-relativity code AthenaK.</p><p>Second-order NQT interpolation is essentially indistinguishable in accuracy from logarithmic interpolation while being faster, which makes it a drop-in replacement for linear interpolation on logarithmic grids. In AthenaK, replacing the logarithm with second-order NQT functions in the equation-of-state interpolation sped up the total calculation by as much as 30%. The method is implemented in the open-source singularity-eos library and in the AthenaK and Phoebus codes, and reference implementations are publicly available.</p></article>
+  <figure class="figure"><img src="news_images/hammond25.png" alt="Bar chart of the speedup of first- and second-order NQT interpolation over logarithmic interpolation in AthenaK neutron-star simulations on eight processor architectures"><figcaption>Speedup of AthenaK simulations of an isolated neutron star when the logarithms in equation-of-state interpolation are replaced by first-order (NQTo1) or second-order (NQTo2) not-quite-transcendental functions, on various CPU and GPU architectures. Figure from <a href="https://arxiv.org/abs/2501.05410">arXiv:2501.05410</a>.</figcaption></figure>
+</div></section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <img src="frh-logo.png" alt="NP3M" width="180" height="50">
+      <p>Nuclear Physics from Multi-Messenger Mergers &mdash; an NSF Focused Research Hub.</p>
+      <a class="footer-cta" href="https://multimessenge-kof2110.slack.com">Join our Slack channel <svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+    <div><h2>About</h2><ul><li><a href="index.html">Home</a></li><li><a href="science.html">Science</a></li><li><a href="policy.html">Code of Conduct &amp; Policy</a></li><li><a href="contact.html">Contact</a></li></ul></div><div><h2>People</h2><ul><li><a href="fellows.html">NP3M Fellows</a></li><li><a href="people.html">Participating Scientists</a></li><li><a href="executive_board.html">Executive Board</a></li><li><a href="people.html#advisory-committee">Advisory Committee</a></li></ul></div><div><h2>Research</h2><ul><li><a href="news.html">NP3M News</a></li><li><a href="seminars.html">Seminar Series</a></li><li><a href="https://dcc.np3m.org">Document Control Center</a></li></ul></div><div><h2>Events</h2><ul><li><a href="school_2025.html">2025 Summer School</a></li><li><a href="site_collab.html">NSF Site Visit &amp; Collaboration Meeting</a></li><li><a href="kickoff.html">Kickoff Meeting</a></li></ul></div>
+  </div>
+  <div class="footer-bottom">
+    <div class="wrap">
+      <p>NP3M is supported by the National Science Foundation under Grant Number
+      <a href="https://nsf.gov/awardsearch/showAward?AWD_ID=2623480">26-23480</a>.
+      Any opinions, findings, and conclusions or recommendations expressed in this material are those of the
+      author(s) and do not necessarily reflect the views of the National Science Foundation.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

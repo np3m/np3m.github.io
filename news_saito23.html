@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uncertainty Quantification of Mass Models using Ensemble Bayesian Model Averaging | NP3M</title>
+<meta name="description" content="Nuclear Physics from Multi-Messenger Mergers (NP3M), an NSF Focused Research Hub.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="utility"><div class="wrap">
+    <span>An NSF Focused Research Hub</span>
+    <span class="util-links"><a href="https://nsf.gov/awardsearch/showAward?AWD_ID=2623480">NSF Award 26-23480</a><a href="contact.html">Contact</a></span>
+  </div></div>
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="NP3M home">
+      <img src="frh-logo.png" alt="NP3M" width="168" height="47">
+      <span class="brand-text">Nuclear Physics from<br>Multi-Messenger Mergers</span>
+    </a>
+    <button class="burger" aria-expanded="false" aria-controls="primary-nav" aria-label="Menu"><span></span><span></span><span></span></button>
+    <nav id="primary-nav" aria-label="Primary"><ul><li class="has-menu"><button class="top" aria-expanded="false">About<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button><ul class="menu"><li><a href="executive_board.html">Executive Board</a></li><li><a href="policy.html">Code of Conduct &amp; Policy</a></li><li><a href="contact.html">Contact</a></li></ul></li><li class="has-menu"><button class="top" aria-expanded="false">Science<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button><ul class="menu"><li><a href="science.html">Overview</a></li><li><a href="publications.html">Publications</a></li></ul></li><li class="has-menu"><button class="top" aria-expanded="false">People<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button><ul class="menu"><li><a href="fellows.html">NP3M Fellows</a></li><li><a href="people.html">Participating Scientists</a></li></ul></li><li><a class="top" href="news.html">News</a></li><li><a class="top" href="seminars.html">Seminars</a></li><li class="has-menu"><button class="top" aria-expanded="false">Events<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button><ul class="menu"><li><a href="school_2025.html">2025 Summer School</a></li><li><a href="site_collab.html">NSF Site Visit &amp; Collaboration Meeting</a></li><li><a href="kickoff.html">Kickoff Meeting</a></li></ul></li></ul></nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="page-head"><div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><a href="news.html">News</a><span>/</span>Article</nav>
+  <p class="kicker">May 2, 2023</p>
+  <h1 class="h1-article">Uncertainty Quantification of Mass Models using Ensemble Bayesian Model Averaging</h1>
+  <p class="page-lead authors">Yukiya Saito, Iris Dillmann, Reiner Kruecken, Matthew R. Mumpower, and Rebecca Surman</p>
+  <div class="chips"><a class="chip solid" href="https://doi.org/10.1103/PhysRevC.109.054301">Phys. Rev. C 109 (2024) 054301 <svg class="ico ext" viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4H4v12h12v-4M11 4h5v5m0-5-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="chip" href="https://arxiv.org/abs/2305.01782">arXiv:2305.01782 <svg class="ico ext" viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4H4v12h12v-4M11 4h5v5m0-5-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+</div></section>
+<section class="band"><div class="wrap prose-grid">
+  <article class="prose"><p>Nuclear mass models provide predictions for the masses of atomic nuclei across the whole chart of nuclides, and they play an important role in understanding the synthesis of heavy elements in the rapid neutron capture process (r-process), which involves extremely neutron-rich nuclei that have not been measured. Estimating the size of the uncertainty associated with the predictions of each mass model, however, remains a challenging task.</p><p>Yukiya Saito, Iris Dillmann, Reiner Kruecken, Matthew R. Mumpower and Rebecca Surman introduce a method to quantify the uncertainty of one-neutron separation energies using ensemble Bayesian model averaging (EBMA). The method combines the mass models WS4, DZ29, KUTY05, HFB31 and ETFSI2 as a mixture of normal distributions, whose weights and widths are inferred from experimental data with Markov chain Monte Carlo sampling using the No-U-Turn sampler. The authors fit the ensemble to the whole chart of nuclides as well as to each isotopic, isotonic and isobaric chain, and test the quality of the uncertainty estimates by fitting to the AME2003 mass evaluation and comparing with the new data in AME2020.</p><p>The EBMA model fitted to the whole chart of nuclides provides reliable uncertainty estimates: based on the AME2003 data, the average size of its uncertainty on the neutron separation energies is 0.48&nbsp;MeV, and it covers 95% of the new data in AME2020. The models fitted to individual chains show signs of underconfidence and overfitting, but their weights indicate which mass models perform well in different parts of the chart of nuclides. The uncertainty estimates can also be used to detect outliers: some nuclei on or close to the <i>N</i>&nbsp;=&nbsp;<i>Z</i> line deviate significantly, suggesting that the mass models do not fully capture the Wigner effect. The authors recommend including a wide range of mass models in the ensemble, and note that improvements of the method that put more emphasis on the neutron-rich region will be necessary.</p></article>
+  <figure class="figure"><img src="news_images/saito23.png" alt="One-neutron separation energies of nickel, tin and gadolinium isotopes relative to the FRDM2012 model, showing EBMA uncertainty bands, individual mass models and AME2020 data."><figcaption>One-neutron separation energies of the Ni, Sn and Gd isotopic chains relative to the FRDM2012 model. The bands show the 68% highest density intervals of the EBMA models fitted to the whole chart of nuclides and to each isotopic chain (left), and to each isotonic and isobaric chain (right), compared with the AME2020 data (triangles) and the individual mass models (gray dashed lines). Figure from <a href="https://arxiv.org/abs/2305.01782">arXiv:2305.01782</a>.</figcaption></figure>
+</div></section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <img src="frh-logo.png" alt="NP3M" width="180" height="50">
+      <p>Nuclear Physics from Multi-Messenger Mergers &mdash; an NSF Focused Research Hub.</p>
+      <a class="footer-cta" href="https://multimessenge-kof2110.slack.com">Join our Slack channel <svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+    <div><h2>About</h2><ul><li><a href="index.html">Home</a></li><li><a href="science.html">Science</a></li><li><a href="policy.html">Code of Conduct &amp; Policy</a></li><li><a href="contact.html">Contact</a></li></ul></div><div><h2>People</h2><ul><li><a href="fellows.html">NP3M Fellows</a></li><li><a href="people.html">Participating Scientists</a></li><li><a href="executive_board.html">Executive Board</a></li><li><a href="people.html#advisory-committee">Advisory Committee</a></li></ul></div><div><h2>Research</h2><ul><li><a href="news.html">NP3M News</a></li><li><a href="seminars.html">Seminar Series</a></li><li><a href="https://dcc.np3m.org">Document Control Center</a></li></ul></div><div><h2>Events</h2><ul><li><a href="school_2025.html">2025 Summer School</a></li><li><a href="site_collab.html">NSF Site Visit &amp; Collaboration Meeting</a></li><li><a href="kickoff.html">Kickoff Meeting</a></li></ul></div>
+  </div>
+  <div class="footer-bottom">
+    <div class="wrap">
+      <p>NP3M is supported by the National Science Foundation under Grant Number
+      <a href="https://nsf.gov/awardsearch/showAward?AWD_ID=2623480">26-23480</a>.
+      Any opinions, findings, and conclusions or recommendations expressed in this material are those of the
+      author(s) and do not necessarily reflect the views of the National Science Foundation.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
